@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#########",
+    "#########",
+    "#########",
+    "######P##",
+    "##C#TRUE#",
+    "#DRAW#J##",
+    "##O#EXAM#",
+    "BURQA####",
+    "##E#KUKI#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "PUJA",
+      "clue": "She then drew a comparison with Kanjak ____, a Hindu ritual observed during Navratri in",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kusha Kapila, Swati Sachdeva face backlash for joking about men serving water: ‘Wash our feet’",
+        "url": "https://indianexpress.com/article/entertainment/kusha-kapila-swati-sachdeva-face-backlash-for-joking-about-men-serving-water-wash-our-feet-11025962/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "CRORE",
+      "clue": "Drought-hit states seek over Rs 78,500 ____ in NDRF aid",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drought-hit states seek over Rs 78,500 crore in NDRF aid",
+        "url": "https://indianexpress.com/article/india/drought-relief-five-states-ndrf-assistance-11026060/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "TRUE",
+      "clue": "Mishra offered Salman Khan’s role in Maine Pyar Kiya? Actor says ‘it is half ____’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Was Piyush Mishra offered Salman Khan’s role in Maine Pyar Kiya? Actor says ‘it is half true’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/was-piyush-mishra-offered-salman-khans-role-in-maine-pyar-kiya-actor-says-it-is-half-true-11025694/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "TWEAK",
+      "clue": "Staying stable, ____ in stance: How Yash Rathod cracked white-ball code",
+      "topic": "sports",
+      "source": {
+        "title": "Staying stable, tweak in stance: How Yash Rathod cracked white-ball code",
+        "url": "https://indianexpress.com/article/sports/cricket/yash-rathod-cracks-white-ball-code-stable-tweak-stance-vidarbha-11026027/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "DRAW",
+      "clue": "Hans Niemann accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz ____",
+      "topic": "sports",
+      "source": {
+        "title": "Hans Niemann accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz draw",
+        "url": "https://indianexpress.com/article/sports/chess/hans-niemann-accuses-magnus-carlsen-of-swearing-quite-loudly-in-blitz-draw-11026105/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "EXAM",
+      "clue": "Another ____ protest hits Yogi govt: Teacher aspirants demand re-test over ‘AI paper’",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Another exam protest hits Yogi govt: Teacher aspirants demand re-test over ‘AI paper’",
+        "url": "https://indianexpress.com/article/cities/lucknow/prayagraj-uttar-pradesh-artificial-intelligence-generated-paper-teacher-exam-aspirants-protest-several-detained-11026048/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "BURQA",
+      "clue": "Complaint filed against Shah Rukh Khan, producers over portrayal of ____-clad woman in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "Complaint filed against Shah Rukh Khan, producers over portrayal of burqa-clad woman in King",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/complaint-filed-against-shah-rukh-khan-over-portrayal-of-burqa-clad-woman-in-king-11025948/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "KUKI",
+      "clue": "conflict that broke out between Meiteis and ____-Zos in May 2023, which roiled Manipur, Biren's",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Manipur rejig before polls, BJP names new chief; Biren Singh back on centre stage",
+        "url": "https://indianexpress.com/article/political-pulse/manipur-bjp-chief-sapam-ranjan-singh-biren-11026016/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "BURQA"
+        },
+        {
+          "word": "3D",
+          "guess": "TWEAK"
+        },
+        {
+          "word": "2D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "5A",
+          "guess": "EXAM"
+        },
+        {
+          "word": "4A",
+          "guess": "DRAW"
+        },
+        {
+          "word": "3A",
+          "guess": "TRUE"
+        },
+        {
+          "word": "1D",
+          "guess": "PUJA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PUJA"
+        },
+        {
+          "word": "6A",
+          "guess": "BURQA"
+        },
+        {
+          "word": "3D",
+          "guess": "TWEAK"
+        },
+        {
+          "word": "5A",
+          "guess": "EXAM"
+        },
+        {
+          "word": "2D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "4A",
+          "guess": "DRAW"
+        },
+        {
+          "word": "3A",
+          "guess": "TRUE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KUKI"
+        },
+        {
+          "word": "6A",
+          "guess": "BURQA"
+        },
+        {
+          "word": "3D",
+          "guess": "TWEAK"
+        },
+        {
+          "word": "2D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "5A",
+          "guess": "EXAM"
+        },
+        {
+          "word": "4A",
+          "guess": "DRAW"
+        },
+        {
+          "word": "3A",
+          "guess": "TRUE"
+        },
+        {
+          "word": "1D",
+          "guess": "PUJA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

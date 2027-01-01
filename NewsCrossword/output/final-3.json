@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "###HASINA",
+    "####N####",
+    "####AKANE",
+    "#KHAN####",
+    "####DAWAR",
+    "#####S#J#",
+    "####VIJAY",
+    "#####A#Y#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "HASINA",
+      "clue": "Former Bangladesh Prime Minister Sheikh ____ on Thursday sent New Year wishes to the people",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Let the new year be a year of turning around’: Hasina’s message to people of Bangladesh",
+        "url": "https://indianexpress.com/article/cities/kolkata/sheikh-hasina-new-year-message-bangladesh-2027-11028755/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ANAND",
+      "clue": "railway official said the two trains will operate between ____ Vihar in Delhi and Howrah.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Two Amrit Bharat Express trains between Delhi and Howrah: Check travel time, stops, timings",
+        "url": "https://indianexpress.com/article/india/delhi-howrah-amrit-bharat-express-stops-timings-11028738/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "AKANE",
+      "clue": "Saki Matsumoto stunned six-time World Championships medallist ____ Yamaguchi in the semi-final of the Japan",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager stuns 3-time World Champ Akane Yamaguchi at Japan nationals in new 15 points system",
+        "url": "https://indianexpress.com/article/sports/badminton/akane-yamaguchi-teenager-japan-nationals-new-15-point-system-11028388/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "KHAN",
+      "clue": "Hina ____ has weighed in on the ongoing debate over whether singer Qazi Touqeer lost",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hina Khan rejects ‘Kashmir curse’ theory over Qazi Touqeer’s Bigg Boss 20 loss: ‘Stop playing victim’",
+        "url": "https://indianexpress.com/article/entertainment/television/hina-khan-rejects-kashmir-curse-theory-over-qazi-touqeers-bigg-boss-20-loss-11028540/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "DAWAR",
+      "clue": "affected areas of Bandipora district – from ____ to Tulail Valley – which received heavy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Avalanche buries J&K village near LoC: Rescue teams battle snow and bad weather to reach missing residents",
+        "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-tulail-rescue-death-toll-11028757/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "ASIA",
+      "clue": "– Great Britain (Europe, via England), India (____), Australia (Oceania) and South Africa (Africa) –",
+      "topic": "sports",
+      "source": {
+        "title": "Indian men’s and women’s cricket team book berth for 2028 LA Olympics",
+        "url": "https://indianexpress.com/article/sports/cricket/india-men-women-cricket-teams-qualify-2028-los-angeles-olympics-la28-11028598/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "AJAY",
+      "clue": "Bachchan will recall his first encounter with ____ Devgn's father, action choreographer-filmmaker Veeru Devgn on",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amitabh Bachchan recalls Ajay Devgn’s father being whipped on Reshma Aur Shera set: ‘He didn’t say a word’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/amitabh-bachchan-recalls-ajay-devgns-father-being-whipped-on-reshma-aur-shera-set-11028559/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "VIJAY",
+      "clue": "shades: The remarkable versatility of Mamitha Baiju in 2026 ____'s Jana Nayagan, directed by H.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rajinikanth and Suriya’s earn Rs 850 cr each, power Tamil cinema’s Rs 3,144 cr box office year",
+        "url": "https://indianexpress.com/article/entertainment/tamil/rajinikanth-and-suriyas-earn-rs-850-cr-each-power-tamil-cinemas-rs-3144-cr-box-office-year-11028334/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AKANE"
+        },
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "7D",
+          "guess": "AJAY"
+        },
+        {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "5A",
+          "guess": "PARAS"
+        },
+        {
+          "word": "2D",
+          "guess": "STAND"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "AJAY"
+        },
+        {
+          "word": "8A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "AKANE"
+        },
+        {
+          "word": "1A",
+          "guess": "HANDLE"
+        },
+        {
+          "word": "2D",
+          "guess": "THANK"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "DAWAR"
+        },
+        {
+          "word": "2D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "1A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "7D",
+          "guess": "AJAY"
+        },
+        {
+          "word": "3A",
+          "guess": "AKANE"
+        },
+        {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ALSO"
+        },
+        {
+          "word": "8A",
+          "guess": "TOTAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

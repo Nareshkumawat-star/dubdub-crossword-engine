@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "######K##",
+    "######U##",
+    "####CAMP#",
+    "##YOU#A##",
+    "####PARTY",
+    "#####R###",
+    "####AJITH",
+    "#####U###",
+    "###HONEY#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "KUMAR",
+      "clue": "Raina Best Visa Power Zone Round Akshay ____ - Ravi Kishan - Winner Saif Ali",
+      "topic": "entertainment",
+      "source": {
+        "title": "Koffee With Karan’s Koffee Awards: Shah Rukh Khan wins despite being a no-show",
+        "url": "https://indianexpress.com/article/entertainment/web-series/koffee-with-karan-koffee-awards-winners-list-shah-rukh-khan-ravi-kishan-ibrahim-ali-khan-kareena-kapoor-11027359/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "CAMP",
+      "clue": "With large crowds expected to throng Pune ____ and Deccan Gymkhana area for New Year",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Traffic diversions in place for New Year’s Eve in Pune",
+        "url": "https://indianexpress.com/article/cities/pune/traffic-diversions-in-place-for-new-years-eve-11027439/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "CUP",
+      "clue": "of those records during the 2023 World ____ and now has 57 centuries in ODIs.",
+      "topic": "sports",
+      "source": {
+        "title": "Can Virat Kohli reach 100 hundreds? Not if he retires after 2027 World Cup, says former India opener",
+        "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-100-centuries-hundreds-sachin-tendulkar-2027-world-cup-retirement-11027042/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "YOU",
+      "clue": "If he’s ignored, ____’re doing injustice to what he has done, and to him.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal",
+        "url": "https://indianexpress.com/article/sports/cricket/dilip-vengsarkar-backs-yashasvi-jaiswal-2027-world-cup-vijay-hazare-trophy-11027124/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "PARTY",
+      "clue": "rejoined the Shiromani Akali Dal (SAD) in the presence of ____ president Sukhbir Singh Badal.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Tarn Taran, AAP’s Banga candidate Dr Sukhi joins Akali Dal",
+        "url": "https://indianexpress.com/article/cities/chandigarh/banga-mla-dr-sukhwinder-kumar-sukhi-quits-aap-rejoins-sad-ahead-of-2027-punjab-polls-11027406/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "ARJUN",
+      "clue": "told by his other friends including India’s ____ Erigaisi that Gukesh was a nice guy",
+      "topic": "sports",
+      "source": {
+        "title": "Javokhir Sindarov: ‘Gukesh is truly classy… Magnus often looked down on lot of people’",
+        "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "AJITH",
+      "clue": "The trailer for ____ Kumar's racing documentary Gladiators: In Pursuit of Challenges is out, and",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ajith Kumar’s Gladiator trailer shows car catching fire, wife Shalini on race-day nerves",
+        "url": "https://indianexpress.com/article/entertainment/tamil/ajith-kumars-gladiator-trailer-shows-car-catching-fire-wife-shalini-on-race-day-nerves-11027132/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "HONEY",
+      "clue": "____ Trehan’s film Satluj was released on ZEE5 earlier this year after a long delay,",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Satluj was released legally, banned illegally,’ says director: ‘It brought Punjab together’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/satluj-was-released-legally-banned-illegally-honey-trehan-brought-punjab-together-11026863/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "ARJUN"
+        },
+        {
+          "word": "2D",
+          "guess": "CUP"
+        },
+        {
+          "word": "3A",
+          "guess": "YOU"
+        },
+        {
+          "word": "6A",
+          "guess": "AJITH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "6A",
+          "guess": "AJITH"
+        },
+        {
+          "word": "7A",
+          "guess": "HONEY"
+        },
+        {
+          "word": "5D",
+          "guess": "ARJUN"
+        },
+        {
+          "word": "4A",
+          "guess": "TARAN"
+        },
+        {
+          "word": "2A",
+          "guess": "SAME"
+        },
+        {
+          "word": "2D",
+          "guess": "CUP"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "CAMP"
+        },
+        {
+          "word": "4A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "2D",
+          "guess": "CUP"
+        },
+        {
+          "word": "6A",
+          "guess": "AJITH"
+        },
+        {
+          "word": "1D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

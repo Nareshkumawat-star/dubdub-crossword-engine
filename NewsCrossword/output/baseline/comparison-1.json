@@ -1,0 +1,15 @@
+{
+  "news_date": "2026-12-29",
+  "adaptive_scores": {
+    "sports_fan": 5,
+    "entertainment_fan": 3,
+    "current_affairs_fan": 5
+  },
+  "frozen_scores": {
+    "sports_fan": 7,
+    "entertainment_fan": 7,
+    "current_affairs_fan": 8
+  },
+  "adaptive_error": 1.1666666666666667,
+  "frozen_error": 1.8333333333333333
+}

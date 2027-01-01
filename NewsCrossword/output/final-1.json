@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#########",
+    "#####F###",
+    "####GAMES",
+    "##L##C##I",
+    "##O#LEVON",
+    "#PUNE#I#G",
+    "##D#V#J#H",
+    "####E#A##",
+    "####L#Y##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "FACE",
+      "clue": "Kusha Kapila, Swati Sachdeva ____ backlash for joking about men serving water: ‘Wash our feet’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kusha Kapila, Swati Sachdeva face backlash for joking about men serving water: ‘Wash our feet’",
+        "url": "https://indianexpress.com/article/entertainment/kusha-kapila-swati-sachdeva-face-backlash-for-joking-about-men-serving-water-wash-our-feet-11025962/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "GAMES",
+      "clue": "for India in the 2023 Hangzhou Asian ____, on Tuesday revealed that she had been",
+      "topic": "sports",
+      "source": {
+        "title": "Who is Harmilan Bains, double Asian Games medallist, selected for WWE tryouts",
+        "url": "https://indianexpress.com/article/sports/harmilan-bains-double-asian-games-medallist-profile-wwe-tryouts-11025663/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SINGH",
+      "clue": "Rajbir ____, president of the Devli and Sangam Vihar Vikas Sangh, said residents had locked",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sainik Farms residents protest DDA land survey, allege bid to take over land without paying compensation",
+        "url": "https://indianexpress.com/article/cities/delhi/sainik-farms-residents-protest-dda-land-survey-deoli-1987-acquisition-compensation-delhi-hc-11025979/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "LOUD",
+      "clue": "chouke lagte hai aur aawaaz aata hai (____ crowd roar), usse zyada power milta hai.",
+      "topic": "sports",
+      "source": {
+        "title": "What goes on in Vaibhav Sooryavanshi’s head before facing first ball?",
+        "url": "https://indianexpress.com/article/sports/cricket/inside-vaibhav-sooryavanshi-head-facing-first-ball-india-crowd-feeling-11025409/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "LEVON",
+      "clue": "5 Fabiano Caruana 9.5/13 2582 2517 6 ____ Aronian 9.5/13 2552 2511 7 Anish Giri",
+      "topic": "sports",
+      "source": {
+        "title": "Carlsen questions world title again; Pranav’s move-by-move quality shoots down critique",
+        "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-world-title-pranav-venkatesh-quality-critique-11025683/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "LEVEL",
+      "clue": "DGRE (Defence Geoinformatics Research Establishment) issued a ____ 5 (Black - Extremely Unsafe) avalanche danger",
+      "topic": "current_affairs",
+      "source": {
+        "title": "As incessant snowfall takes a break, Kashmir stares at another ‘unusual’ problem",
+        "url": "https://indianexpress.com/article/india/kashmir-snowfall-death-toll-rises-tourists-evacuated-from-sonamarg-amid-rescue-ops-omar-abdullah-flags-waterlogging-concerns-11025995/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "VIJAY",
+      "clue": "group of women discussing Shah Rukh’s character ____ and how, given his criminal background, he",
+      "topic": "entertainment",
+      "source": {
+        "title": "SRK, Suhana, Baadshah throwback: What’s in King’s new promo released after Durga Puja scene row",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-shah-rukh-khan-drops-new-promo-featuring-suhana-after-durga-puja-scene-row-11025878/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "PUNE",
+      "clue": "been filed in courts in Delhi and ____ against a total of 23 accused, including",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rs 36,000-crore GainBitcoin fraud: CBI files chargesheets in Pune, Delhi",
+        "url": "https://indianexpress.com/article/cities/pune/rs-36000-crore-gainbitcoin-fraud-cbi-files-chargesheets-in-pune-delhi-11025977/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LOUD"
+        },
+        {
+          "word": "2A",
+          "guess": "GAMES"
+        },
+        {
+          "word": "1D",
+          "guess": "FACE"
+        },
+        {
+          "word": "5A",
+          "guess": "LEVON"
+        },
+        {
+          "word": "3D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "7A",
+          "guess": "PULL"
+        },
+        {
+          "word": "5D",
+          "guess": "LOWER"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "1D",
+          "guess": "FACE"
+        },
+        {
+          "word": "2A",
+          "guess": "GAMES"
+        },
+        {
+          "word": "5D",
+          "guess": "LEGAL"
+        },
+        {
+          "word": "5A",
+          "guess": "NEVER"
+        },
+        {
+          "word": "7A",
+          "guess": "HERE"
+        },
+        {
+          "word": "4D",
+          "guess": "KAHI"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "LEVEL"
+        },
+        {
+          "word": "1D",
+          "guess": "FACE"
+        },
+        {
+          "word": "3D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2A",
+          "guess": "GAMES"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

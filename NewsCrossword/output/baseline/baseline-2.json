@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "####K#T##",
+    "####HEAVY",
+    "####A#R##",
+    "####NANAK",
+    "#####H##O",
+    "####REACH",
+    "#####A##L",
+    "###SIDE#I"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "KHAN",
+      "clue": "Romania announces free screening for Shah Rukh ____’s King amid row Karan admitted that the",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar had the option to remove Kangana Ranaut’s ‘nepotism’ remark, chose not to",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-kangana-ranaut-nepotim-remark-koffee-with-karan-option-to-remove-it-11027351/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "TARN",
+      "clue": "After ____ Taran, AAP’s Banga candidate Dr Sukhi joins Akali Dal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Tarn Taran, AAP’s Banga candidate Dr Sukhi joins Akali Dal",
+        "url": "https://indianexpress.com/article/cities/chandigarh/banga-mla-dr-sukhwinder-kumar-sukhi-quits-aap-rejoins-sad-ahead-of-2027-punjab-polls-11027406/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "HEAVY",
+      "clue": "No Entry to ____ Vehicles Entry of ____ and very ____ vehicles has been banned",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Traffic diversions in place for New Year’s Eve in Pune",
+        "url": "https://indianexpress.com/article/cities/pune/traffic-diversions-in-place-for-new-years-eve-11027439/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "NANAK",
+      "clue": "Guru Randhawa apologises for sharing AI photo with Guru ____: ‘Don’t want to hurt sentiments’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guru Randhawa apologises for sharing AI photo with Guru Nanak: ‘Don’t want to hurt sentiments’",
+        "url": "https://indianexpress.com/article/entertainment/music/guru-randhawa-apologises-for-sharing-ai-photo-with-guru-nanak-dont-want-to-hurt-sentiments-11026807/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "AHEAD",
+      "clue": "____ of Pune Grand Tour, citizens can expect double coverage of good roads",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ahead of Pune Grand Tour, citizens can expect double coverage of good roads",
+        "url": "https://indianexpress.com/article/cities/pune/grand-tour-tenders-road-quality-city-11027438/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "KOHLI",
+      "clue": "‌last World Cup I’m going to play for India,” Virat ____ told broadcaster JioStar earlier.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I don’t think they have the team to reach or win the final’: Badrinath on India’s chances at 2027 World Cup",
+        "url": "https://indianexpress.com/article/sports/cricket/subramaniam-badrinath-india-2027-odi-world-cup-semi-final-prediction-virat-kohli-11027420/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "REACH",
+      "clue": "Can Virat Kohli ____ 100 hundreds? Not if he retires after 2027 World Cup, says",
+      "topic": "sports",
+      "source": {
+        "title": "Can Virat Kohli reach 100 hundreds? Not if he retires after 2027 World Cup, says former India opener",
+        "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-100-centuries-hundreds-sachin-tendulkar-2027-world-cup-retirement-11027042/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SIDE",
+      "clue": "‘Virat Kohli has a spiritual ____ to him’: Amitabh Bachchan recalls their meeting in Rishikesh",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Virat Kohli has a spiritual side to him’: Amitabh Bachchan recalls their meeting in Rishikesh",
+        "url": "https://indianexpress.com/article/entertainment/television/virat-kohli-spiritual-side-amitabh-bachchan-meeting-in-rishikesh-kbc-11027223/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "NANAK"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "8A",
+          "guess": "SIDE"
+        },
+        {
+          "word": "7A",
+          "guess": "REACH"
+        },
+        {
+          "word": "5D",
+          "guess": "AHEAD"
+        },
+        {
+          "word": "2D",
+          "guess": "TARN"
+        },
+        {
+          "word": "1D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "4A",
+          "guess": "NANAK"
+        },
+        {
+          "word": "8A",
+          "guess": "SIDE"
+        },
+        {
+          "word": "7A",
+          "guess": "REACH"
+        },
+        {
+          "word": "5D",
+          "guess": "AHEAD"
+        },
+        {
+          "word": "2D",
+          "guess": "TARN"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "3A",
+          "guess": "HEART"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "NANAK"
+        },
+        {
+          "word": "8A",
+          "guess": "SIDE"
+        },
+        {
+          "word": "5D",
+          "guess": "AHEAD"
+        },
+        {
+          "word": "7A",
+          "guess": "REACH"
+        },
+        {
+          "word": "2D",
+          "guess": "TARN"
+        },
+        {
+          "word": "3A",
+          "guess": "HEAVY"
+        },
+        {
+          "word": "1D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

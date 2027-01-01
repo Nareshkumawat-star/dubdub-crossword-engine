@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "training-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "#####U###",
+    "####UNION",
+    "#####I###",
+    "#S##STAND",
+    "#L##M#M##",
+    "#A#NITISH",
+    "#M##T#T##",
+    "#SIMHA###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "UNIT",
+      "clue": "would probably not have accepted Bethlehem Kudumba ____, the Malayalam blockbuster that grossed over Rs",
+      "topic": "entertainment",
+      "source": {
+        "title": "Akhil Akkineni faces backlash over saying he’d turn down Rs 332 cr hit Bethlehem Kudumba Unit",
+        "url": "https://indianexpress.com/article/entertainment/telugu/akhil-akkineni-faces-backlash-says-hed-turn-down-bethlehem-kudumba-unit-11021820/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "UNION",
+      "clue": "the start of the ongoing Winter Session, the ____ government agreed to hold the discussion.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ahead of House debate next week, Government preps its tribal welfare pitch",
+        "url": "https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "SLAMS",
+      "clue": "In Bengal, JP Nadda ____ past govts for ‘sidelining’ Sahibzadas’ martyrdom",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Bengal, JP Nadda slams past govts for ‘sidelining’ Sahibzadas’ martyrdom",
+        "url": "https://indianexpress.com/article/cities/kolkata/jp-nadda-veer-bal-diwas-sahibzadas-martyrdom-west-bengal-81000-institutions-11022052/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "STAND",
+      "clue": "Genelia maintained that while she would always ____ up against the oppression of women, she",
+      "topic": "entertainment",
+      "source": {
+        "title": "Genelia Deshmukh addresses feminism row, says she will call out ‘uncalled-for male-bashing’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/genelia-deshmukh-addresses-feminism-row-says-she-will-call-out-uncalled-for-male-bashing-11021961/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "SMITH",
+      "clue": "a similar path, pulling Jake Fraser-McGurk out of the IPL auction and retaining Steve ____.",
+      "topic": "sports",
+      "source": {
+        "title": "Six times less than Marsh? Multan Sultans owner tells Pakistani players why they can’t match foreign pay",
+        "url": "https://indianexpress.com/article/sports/cricket/multan-sultans-owner-gohar-shah-defends-psl-overseas-spending-ipl-clash-11022011/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "AMIT",
+      "clue": "Answers to global problems are in Sanatan knowledge: ____ Shah",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Answers to global problems are in Sanatan knowledge: Amit Shah",
+        "url": "https://indianexpress.com/article/cities/ahmedabad/amit-shah-gandhinagar-sanatan-philosophy-gyan-bharatam-png-network-11022123/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "NITISH",
+      "clue": "They brought in 32-year-old ____ Rana for just 50 lakhs.",
+      "topic": "sports",
+      "source": {
+        "title": "‘They have gone back to the older philosophy’: Aakash Chopra on CSK",
+        "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-nitish-rana-csk-ipl-2027-auction-11021711/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SIMHA",
+      "clue": "His younger brother, Sri ____ Koduri, is an actor.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Kaala Bhairava marries actor Kavya Kalyanram in an intimate ceremony",
+        "url": "https://indianexpress.com/article/entertainment/telugu/singer-kaala-bhairava-marries-actor-kavya-kalyanram-11021729/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SLAMS"
+        },
+        {
+          "word": "6A",
+          "guess": "NITISH"
+        },
+        {
+          "word": "5D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "1D",
+          "guess": "UNIT"
+        },
+        {
+          "word": "4A",
+          "guess": "START"
+        },
+        {
+          "word": "7A",
+          "guess": "SACHA"
+        },
+        {
+          "word": "2A",
+          "guess": "ANGER"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "STAND"
+        },
+        {
+          "word": "1D",
+          "guess": "UNIT"
+        },
+        {
+          "word": "3D",
+          "guess": "SLAMS"
+        },
+        {
+          "word": "7A",
+          "guess": "SIMHA"
+        },
+        {
+          "word": "5D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "6A",
+          "guess": "EATING"
+        },
+        {
+          "word": "4D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "UNION"
+        },
+        {
+          "word": "3D",
+          "guess": "SLAMS"
+        },
+        {
+          "word": "5D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "1D",
+          "guess": "UNIT"
+        },
+        {
+          "word": "4A",
+          "guess": "STATE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "training-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "#########",
+    "CAKE#####",
+    "##A#Z#T##",
+    "##S#IYER#",
+    "#KHAN#L#N",
+    "##M#DELHI",
+    "##I#A#S#C",
+    "##R#####K"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CAKE",
+      "clue": "A team member was seen cutting a ____ as Bachchan stood surrounded by crew members",
+      "topic": "entertainment",
+      "source": {
+        "title": "KBC 18 completes 100 episodes, Amitabh Bachchan puzzled by celebrations: ‘Why the cake?",
+        "url": "https://indianexpress.com/article/entertainment/television/kaun-banega-crorepati-18-completes-100-episodes-amitabh-bachchan-puzzled-by-celebrations-11024438/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "KASHMIR",
+      "clue": "Heavy snowfall in ____: Indian Railways facilitated travel for more than 42,000 passengers in the",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kashmir snowfall: Railways facilitates 42,000 passengers, operates 13 special trains in 3 days",
+        "url": "https://indianexpress.com/article/india/kashmir-snowfall-railways-42000-passengers-13-special-trains-11024616/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "ZINDA",
+      "clue": "a single bona fide blockbuster since Tiger ____ Hai (2017), even though some of his",
+      "topic": "entertainment",
+      "source": {
+        "title": "Apoorva Lakhia reacts to Salman Khan-starrer Maatrubhumi’s dismal Rs 55 crore box office haul",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/apoorva-lakhia-reacts-to-rs-55-crore-bombing-of-salman-khan-film-maatrubhumi-11024376/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "TELLS",
+      "clue": "But class always ____ in the end.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Class always tells in the end’: Sunil Gavaskar’s high praise for Shreyas Iyer",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-sunil-gavaskar-praise-class-india-sri-lanka-11024274/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "made 54 off 31 balls and added 91 for the fourth wicket with Shreyas ____.",
+      "topic": "sports",
+      "source": {
+        "title": "Tilak Varma is ‘a proper, complete package’, says Mohammad Kaif",
+        "url": "https://indianexpress.com/article/sports/cricket/tilak-varma-complete-package-india-middle-order-mohammad-kaif-11024558/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "KHAN",
+      "clue": "rehearsing for the UK premiere, Shah Rukh ____ decided to pay them a surprise visit.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Palash Sen’s UCLA-educated son is a ‘struggling actor’ in Hollywood; what Shah Rukh Khan told him",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/palash-sens-ucla-educated-son-is-a-struggling-actor-in-hollywood-what-shah-rukh-khan-told-him-11024364/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "NICK",
+      "clue": "in the mix, definitely,” Cricket Victoria CEO ____ Cummins said without taking the name of",
+      "topic": "sports",
+      "source": {
+        "title": "IPL franchise among six in fray to buy Melbourne Renegades for $200 million",
+        "url": "https://indianexpress.com/article/sports/cricket/ipl-franchise-in-fray-buy-melbourne-renegades-bbl-11024500/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "DELHI",
+      "clue": "The Municipal Corporation of ____ (MCD) House witnessed uproar on Monday as Aam Aadmi Party",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AAP disrupts MCD House over FIR against 5 councillors",
+        "url": "https://indianexpress.com/article/cities/delhi/aap-disrupts-mcd-house-over-fir-against-5-councillors-11024633/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "NICK"
+        },
+        {
+          "word": "5A",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": "TELLS"
+        },
+        {
+          "word": "6A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "3D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "8A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "1A",
+          "guess": "JOKE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ZINDA"
+        },
+        {
+          "word": "6A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "1A",
+          "guess": "CAKE"
+        },
+        {
+          "word": "4D",
+          "guess": "TELLS"
+        },
+        {
+          "word": "5A",
+          "guess": "IYER"
+        },
+        {
+          "word": "2D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "8A",
+          "guess": "DILIP"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "4D",
+          "guess": "TELLS"
+        },
+        {
+          "word": "6A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "FINDS"
+        },
+        {
+          "word": "1A",
+          "guess": "CAKE"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

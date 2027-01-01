@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "training-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#########",
+    "#####Q###",
+    "####HUMPY",
+    "#####I###",
+    "##S#STAY#",
+    "#PUNE#A##",
+    "##N#VIRAT",
+    "##I#A#T##",
+    "##L#K#I##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "QUIT",
+      "clue": "Piyush Mishra on why he ____ theatre after 20 years: ‘Left ideology ruined my mind’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Piyush Mishra on why he quit theatre after 20 years: ‘Left ideology ruined my mind’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/the-great-indian-kapil-show-piyush-mishra-on-why-he-quit-theatre-after-20-years-11022627/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "HUMPY",
+      "clue": "____ in race to win third title In the Women’s World Rapid Championship tournament, Kateryna",
+      "topic": "sports",
+      "source": {
+        "title": "Carlsen, Caruana, Arjun, Pragg… and a 15-year-old IM rated 300 points lower: A 6-way tie at top",
+        "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-arjun-erigaisi-praggnanandhaa-6-way-tie-world-rapid-11023241/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "SUNIL",
+      "clue": "class cricket, and former India captain and ____ Gavaskar, widely rated among the greatest cricketers",
+      "topic": "sports",
+      "source": {
+        "title": "‘Played for 15 years, talked for 50’: Kapil Dev on his respect for Sunil Gavaskar, Ravi Shastri as commentators",
+        "url": "https://indianexpress.com/article/sports/cricket/kapil-dev-sunil-gavaskar-ravi-shastri-harsha-bhogle-gautam-gambhir-commentators-respect-11022702/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "STAY",
+      "clue": "____ blessed and keep shining, Bhaijaan ❤️.\" Several members of the film industry too took",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan cuts birthday cake with Monster makers; Nayanthara calls him her ‘favourite human’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-cuts-birthday-cake-with-monster-makers-nayanthara-favourite-human-11022879/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "SEVAK",
+      "clue": "money from former Lunawada BJP MLA Jignesh ____ by threatening to circulate alleged private chat",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Private chats, Rs 15 lakh demand and a police trap: Two women held for blackmailing ex-Gujarat BJP MLA",
+        "url": "https://indianexpress.com/article/cities/ahmedabad/mahisagar-extortion-trap-former-bjp-mla-jignesh-sevak-two-women-arrested-11023127/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "AARTI",
+      "clue": "____, the co-founder of OZiva, was born and raised in Chandigarh in a middle-class family.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From a Mumbai living room to HUL’s acquisition: How Aarti’s OZiva emerged as a wellness powerhouse",
+        "url": "https://indianexpress.com/article/cities/chandigarh/aarti-gill-oziva-journey-from-rs-20-lakh-debt-to-hul-acquisition-giga-capital-and-shark-tank-india-season-6-11023185/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "PUNE",
+      "clue": "into the shootout outside a pub in ____’s Kalyani Nagar has revealed that a group",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pune pub shootout: 3 teens held, hired by Rohit Godara gang on Telegram",
+        "url": "https://indianexpress.com/article/cities/pune/pune-pub-shootout-minors-detained-godara-gang-link-11023146/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "VIRAT",
+      "clue": "After ____ Kohli spoke out against unruly “fans” who mobbed his car as he returned",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli & family mobbed in Mysuru, SP says ‘police security was declined’",
+        "url": "https://indianexpress.com/article/sports/virat-kohli-children-scared-confused-fans-mob-car-anushka-sharma-11022511/",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SUNIL"
+        },
+        {
+          "word": "1D",
+          "guess": "QUIT"
+        },
+        {
+          "word": "7A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "2A",
+          "guess": "HUMPY"
+        },
+        {
+          "word": "6A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "4D",
+          "guess": "NEVER"
+        },
+        {
+          "word": "5D",
+          "guess": "AARTI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "QUIT"
+        },
+        {
+          "word": "4A",
+          "guess": "STAY"
+        },
+        {
+          "word": "5D",
+          "guess": "AMONG"
+        },
+        {
+          "word": "7A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "4D",
+          "guess": "SEVEN"
+        },
+        {
+          "word": "3D",
+          "guess": "SUNIL"
+        },
+        {
+          "word": "6A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "SEVAK"
+        },
+        {
+          "word": "6A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "1D",
+          "guess": "QUIT"
+        },
+        {
+          "word": "5D",
+          "guess": "AARTI"
+        },
+        {
+          "word": "7A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "3D",
+          "guess": "SUNIL"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

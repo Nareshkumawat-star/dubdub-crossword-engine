@@ -1,0 +1,287 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-24",
+    "scores": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "mean_absolute_target_error": 2.5,
+    "before": {
+      "current_affairs": 1,
+      "entertainment": 1,
+      "other": 1,
+      "sports": 1
+    },
+    "after": {
+      "current_affairs": 2,
+      "entertainment": 2,
+      "other": 1,
+      "sports": 2
+    },
+    "changes": [
+      {
+        "topic": "sports",
+        "attempts": 6,
+        "correct": 6,
+        "rate": 1.0,
+        "before": 1,
+        "after": 2,
+        "reason": "above target",
+        "headline_fraction_before": 0.75,
+        "headline_fraction_after": 0.5
+      },
+      {
+        "topic": "current_affairs",
+        "attempts": 6,
+        "correct": 6,
+        "rate": 1.0,
+        "before": 1,
+        "after": 2,
+        "reason": "above target",
+        "headline_fraction_before": 0.75,
+        "headline_fraction_after": 0.5
+      },
+      {
+        "topic": "entertainment",
+        "attempts": 12,
+        "correct": 12,
+        "rate": 1.0,
+        "before": 1,
+        "after": 2,
+        "reason": "above target",
+        "headline_fraction_before": 0.75,
+        "headline_fraction_after": 0.5
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-25",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "mean_absolute_target_error": 0.5,
+    "before": {
+      "current_affairs": 2,
+      "entertainment": 2,
+      "other": 1,
+      "sports": 2
+    },
+    "after": {
+      "current_affairs": 1,
+      "entertainment": 3,
+      "other": 1,
+      "sports": 3
+    },
+    "changes": [
+      {
+        "topic": "sports",
+        "attempts": 9,
+        "correct": 7,
+        "rate": 0.778,
+        "before": 2,
+        "after": 3,
+        "reason": "above target",
+        "headline_fraction_before": 0.5,
+        "headline_fraction_after": 0.25
+      },
+      {
+        "topic": "entertainment",
+        "attempts": 9,
+        "correct": 7,
+        "rate": 0.778,
+        "before": 2,
+        "after": 3,
+        "reason": "above target",
+        "headline_fraction_before": 0.5,
+        "headline_fraction_after": 0.25
+      },
+      {
+        "topic": "current_affairs",
+        "attempts": 6,
+        "correct": 3,
+        "rate": 0.5,
+        "before": 2,
+        "after": 1,
+        "reason": "below target",
+        "headline_fraction_before": 0.5,
+        "headline_fraction_after": 0.75
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-26",
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "mean_absolute_target_error": 0.8333333333333334,
+    "before": {
+      "current_affairs": 1,
+      "entertainment": 3,
+      "other": 1,
+      "sports": 3
+    },
+    "after": {
+      "current_affairs": 2,
+      "entertainment": 2,
+      "other": 1,
+      "sports": 2
+    },
+    "changes": [
+      {
+        "topic": "current_affairs",
+        "attempts": 9,
+        "correct": 7,
+        "rate": 0.778,
+        "before": 1,
+        "after": 2,
+        "reason": "above target",
+        "headline_fraction_before": 0.75,
+        "headline_fraction_after": 0.5
+      },
+      {
+        "topic": "sports",
+        "attempts": 6,
+        "correct": 2,
+        "rate": 0.333,
+        "before": 3,
+        "after": 2,
+        "reason": "below target",
+        "headline_fraction_before": 0.25,
+        "headline_fraction_after": 0.5
+      },
+      {
+        "topic": "entertainment",
+        "attempts": 9,
+        "correct": 5,
+        "rate": 0.556,
+        "before": 3,
+        "after": 2,
+        "reason": "below target",
+        "headline_fraction_before": 0.25,
+        "headline_fraction_after": 0.5
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-27",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "mean_absolute_target_error": 0.5,
+    "before": {
+      "current_affairs": 2,
+      "entertainment": 2,
+      "other": 1,
+      "sports": 2
+    },
+    "after": {
+      "current_affairs": 2,
+      "entertainment": 2,
+      "other": 1,
+      "sports": 3
+    },
+    "changes": [
+      {
+        "topic": "sports",
+        "attempts": 9,
+        "correct": 7,
+        "rate": 0.778,
+        "before": 2,
+        "after": 3,
+        "reason": "above target",
+        "headline_fraction_before": 0.5,
+        "headline_fraction_after": 0.25
+      },
+      {
+        "topic": "entertainment",
+        "attempts": 6,
+        "correct": 4,
+        "rate": 0.667,
+        "before": 2,
+        "after": 2,
+        "reason": "in target band",
+        "headline_fraction_before": 0.5,
+        "headline_fraction_after": 0.5
+      },
+      {
+        "topic": "current_affairs",
+        "attempts": 9,
+        "correct": 6,
+        "rate": 0.667,
+        "before": 2,
+        "after": 2,
+        "reason": "in target band",
+        "headline_fraction_before": 0.5,
+        "headline_fraction_after": 0.5
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-28",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "mean_absolute_target_error": 0.5,
+    "before": {
+      "current_affairs": 2,
+      "entertainment": 2,
+      "other": 1,
+      "sports": 3
+    },
+    "after": {
+      "current_affairs": 3,
+      "entertainment": 2,
+      "other": 1,
+      "sports": 3
+    },
+    "changes": [
+      {
+        "topic": "sports",
+        "attempts": 9,
+        "correct": 7,
+        "rate": 0.778,
+        "before": 3,
+        "after": 3,
+        "reason": "above target",
+        "headline_fraction_before": 0.25,
+        "headline_fraction_after": 0.25
+      },
+      {
+        "topic": "entertainment",
+        "attempts": 9,
+        "correct": 6,
+        "rate": 0.667,
+        "before": 2,
+        "after": 2,
+        "reason": "in target band",
+        "headline_fraction_before": 0.5,
+        "headline_fraction_after": 0.5
+      },
+      {
+        "topic": "current_affairs",
+        "attempts": 6,
+        "correct": 5,
+        "rate": 0.833,
+        "before": 2,
+        "after": 3,
+        "reason": "above target",
+        "headline_fraction_before": 0.5,
+        "headline_fraction_after": 0.25
+      }
+    ]
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "training-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#########",
+    "#####S#A#",
+    "####VIRAT",
+    "#####M#K#",
+    "####NIHAL",
+    "#QAZI##S#",
+    "####SHAH#",
+    "####H####",
+    "####AMEEN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "SIMI",
+      "clue": "of the Students Islamic Movement of India (____) to underline how the ideological direction imparted",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rajnath Singh warns students against ideologies glorifying violence, cites SIMI as example",
+        "url": "https://indianexpress.com/article/india/rajnath-singh-abvp-conference-hyderabad-simi-extremism-membership-record-11021083/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "AAKASH",
+      "clue": "Former Indian opener ____ Chopra, speaking about Iyer's topsy-turvy ride, said, \"It has been a",
+      "topic": "sports",
+      "source": {
+        "title": "‘It has been a turbulent year’: Aakash Chopra on Shreyas Iyer",
+        "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-shreyas-iyer-turbulent-2026-zimbabwe-odi-captaincy-11020698/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "VIRAT",
+      "clue": "Comparing the situation with senior stars ____ Kohli and Rohit Sharma, Gavaskar reminded critics that",
+      "topic": "sports",
+      "source": {
+        "title": "Sunil Gavaskar bats for giving Shreyas Iyer a long rope after ODI drop",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-india-drop-sunil-gavaskar-gautam-gambhir-11021097/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "NIHAL",
+      "clue": "Arjun, Pragg and ____ in the fray Standing in his way this time is a",
+      "topic": "sports",
+      "source": {
+        "title": "No Gukesh, no issue! Arjun, Pragg and Nihal lead 22-player-strong Indian challenge to Magnus Carlsen",
+        "url": "https://indianexpress.com/article/sports/chess/gukesh-arjun-erigaisi-praggnanandhaa-nihal-sarin-magnus-carlsen-11021158/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "NISHA",
+      "clue": "insult, based on the complaint of Sneha's sister ____ Gupta, the police said on Friday.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘I am sorry, I’m gone’: Pune student ends life over ‘harassment’ from live-in partner",
+        "url": "https://indianexpress.com/article/cities/pune/pune-student-suicide-live-in-partner-arrested-wagholi-fir-11021056/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "QAZI",
+      "clue": "____ Touqeer, Bigg Boss 20's first runner-up, has recalled his unpleasant experience with Jammu and",
+      "topic": "entertainment",
+      "source": {
+        "title": "Qazi Touqeer slams Omar Abdullah, BJP leaders: ‘Ignored my mails, backing me after Bigg Boss’",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-tears-into-omar-abdullah-bjp-leaders-never-replied-to-my-mails-now-saying-our-son-11020593/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "SHAH",
+      "clue": "Veteran actor Naseeruddin ____'s recent comments over Dhurandhar sparked a row across film industry, with",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naseeruddin Shah hits back at Karan Johar: ‘Should I react to a wag’s garbled semantics?’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-hits-back-at-karan-johar-over-dhurandhar-row-11020994/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "AMEEN",
+      "clue": "anecdote from an interview, when radio announcer ____ Sayani asked the actor about his love",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Drunk’ Mehmood wanted to make Rajiv Gandhi a hero, handed him Rs. 5,000 as signing amount",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mehmood-wanted-to-rajiv-gandhi-an-actor-offered-him-rs-5000-11020937/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "2D",
+          "guess": "AAKASH"
+        },
+        {
+          "word": "4A",
+          "guess": "NIHAL"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1D",
+          "guess": "SIMI"
+        },
+        {
+          "word": "5A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AMEEN"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "5A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "4A",
+          "guess": "NIHAL"
+        },
+        {
+          "word": "2D",
+          "guess": "AAKASH"
+        },
+        {
+          "word": "1D",
+          "guess": "FTII"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NISHA"
+        },
+        {
+          "word": "1D",
+          "guess": "SIMI"
+        },
+        {
+          "word": "4A",
+          "guess": "NIHAL"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "2D",
+          "guess": "AAKASH"
+        },
+        {
+          "word": "5A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "3A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "7A",
+          "guess": "AFTER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

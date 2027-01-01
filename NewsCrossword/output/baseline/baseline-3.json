@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#########",
+    "#########",
+    "####CYBER",
+    "#####O###",
+    "####GUEST",
+    "#ASIA##E#",
+    "##T#N##L#",
+    "##O#GILL#",
+    "##P####I#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "CYBER",
+      "clue": "arrest’ of 90-year-old: How Rs 5.9-crore fraud led Gujarat police to a Chinese ____ gang",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Digital arrest’ of 90-year-old: How Rs 5.9-crore fraud led Gujarat police to a Chinese cyber gang",
+        "url": "https://indianexpress.com/article/cities/ahmedabad/digital-arrest-scam-90-year-old-5-90-crore-11028739/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "YOU",
+      "clue": "gives a peek into how Gill became India’s ODI captain: ‘Numbers tell ____ the story’",
+      "topic": "sports",
+      "source": {
+        "title": "Agarkar gives a peek into how Gill became India’s ODI captain: ‘Numbers tell you the story’",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "GUEST",
+      "clue": "Malaika Arora names ex Arjun Kapoor as the ‘most consistent’ ____ on Koffee With Karan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Malaika Arora names ex Arjun Kapoor as the ‘most consistent’ guest on Koffee With Karan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-11028448/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "GANG",
+      "clue": "Pune pub shootout: Couple linked to Rohit Godara ____ arrested from Rajasthan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pune pub shootout: Couple linked to Rohit Godara gang arrested from Rajasthan",
+        "url": "https://indianexpress.com/article/cities/pune/pune-ballr-pub-shootout-rohit-godara-gang-rajasthan-couple-arrested-11028779/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "SELLI",
+      "clue": "____: The power of doing less Mamitha Baiju's year began with Kara, Vignesh Raja's rural",
+      "topic": "entertainment",
+      "source": {
+        "title": "One actor, many shades: The remarkable versatility of Mamitha Baiju in 2026",
+        "url": "https://indianexpress.com/article/entertainment/tamil/actress-mamitha-baiju-remarkable-versatility-in-2026-11028186/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "ASIA",
+      "clue": "– Great Britain (Europe, via England), India (____), Australia (Oceania) and South Africa (Africa) –",
+      "topic": "sports",
+      "source": {
+        "title": "Indian men’s and women’s cricket team book berth for 2028 LA Olympics",
+        "url": "https://indianexpress.com/article/sports/cricket/india-men-women-cricket-teams-qualify-2028-los-angeles-olympics-la28-11028598/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "STOP",
+      "clue": "Khan rejects ‘Kashmir curse’ theory over Qazi Touqeer’s Bigg Boss 20 loss: ‘____ playing victim’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hina Khan rejects ‘Kashmir curse’ theory over Qazi Touqeer’s Bigg Boss 20 loss: ‘Stop playing victim’",
+        "url": "https://indianexpress.com/article/entertainment/television/hina-khan-rejects-kashmir-curse-theory-over-qazi-touqeers-bigg-boss-20-loss-11028540/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "‘I really like Shubman ____ as captain’: R Ashwin",
+      "topic": "sports",
+      "source": {
+        "title": "‘I really like Shubman Gill as captain’: R Ashwin",
+        "url": "https://indianexpress.com/article/sports/cricket/r-ashwin-aakash-chopra-shubman-gill-test-captaincy-virat-kohli-comparison-11028550/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "6D",
+          "guess": "STOP"
+        },
+        {
+          "word": "3D",
+          "guess": "GANG"
+        },
+        {
+          "word": "3A",
+          "guess": "GUEST"
+        },
+        {
+          "word": "2D",
+          "guess": "YOU"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "4D",
+          "guess": "STYLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GUEST"
+        },
+        {
+          "word": "3D",
+          "guess": "GANG"
+        },
+        {
+          "word": "6D",
+          "guess": "STOP"
+        },
+        {
+          "word": "2D",
+          "guess": "YOU"
+        },
+        {
+          "word": "1A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": "SELLI"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GANG"
+        },
+        {
+          "word": "3A",
+          "guess": "GUEST"
+        },
+        {
+          "word": "6D",
+          "guess": "STOP"
+        },
+        {
+          "word": "2D",
+          "guess": "YOU"
+        },
+        {
+          "word": "1A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": "STILL"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
