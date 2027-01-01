@@ -1,0 +1,13 @@
+{
+  "engine.py": "24411d43f3db15a80799769a1ad4f41aa222bbde7c8c66fca6390a846d97eea3",
+  "starter/check_puzzle.py": "f58904bcb1d9f8ab0527a071b03c24d5f310ffdf72af5cc2318b51d5abd18d1b",
+  "starter/sample_puzzle.json": "a888c616d318811f1b6115e934fb1357fb4f59f09a48faf034de6f0670dbc90e",
+  "output/training/round-1.json": "8acc8da8cdaf1812820603958e2486866c32c855a5e818d1e22d02a1903e8aa1",
+  "output/training/round-2.json": "861f7b137e2cd0822a90cb6901aaebf283f977b185489ec54d372ee24181b462",
+  "output/training/round-3.json": "3fbaddf36298e4bc0544e8358d75aa3346c962fb520160b1deced7270ff80292",
+  "output/training/round-4.json": "4f645694cd8e9e1e12f0fd3a426b503dcfa163c87d078b75de0f0b93c5f51a67",
+  "output/training/round-5.json": "3279e4405351dee4f9a8ec114608502bc4e9952dadda75b4954c37f41e54d767",
+  "output/improvement_log.json": "7e6d908418a1f40f310c3e2f8354eb315d96be787ec8746ad6fd95d21e7e9092",
+  "output/learned_policy.json": "35d3f046da7ca459f53c44a00096f6eca6214b50d62a97d52756cdce00d57f34",
+  "output/run_config.json": "a879398df23decc77150878f73d8f9fabd003d33647deebb9458209f4006e3a9"
+}
